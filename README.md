@@ -102,10 +102,6 @@ Aquí hay un ejemplo de las rutas de la API:
 
 ## 👤 Contacto
 
-* **[Mario Portilla]:** [Tu Perfil de LinkedIn o GitHub](http://www.linkedin.com/in/mario-portilla-8073bb223)
+* **[Mario Portilla]:** [Perfil de LinkedIn](http://www.linkedin.com/in/mario-portilla-8073bb223)
 
 Proyecto Enlace: **https://github.com/MarioPortilla/MediBack.git**
-
----
-
-¿Te gustaría que añadamos una sección de **"Estructura del Proyecto"** para indicar dónde se encuentran los scripts de la base de datos?
